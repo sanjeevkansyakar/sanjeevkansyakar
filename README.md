@@ -1,11 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sanjeev Kansyakar</h1>
 <h3 align="center">I'm a Full-stack Developer from Mumbai, India, who loves development and coding.</h3>
 
-- 🌱 I’m currently learning **Backend concepts like Nodejs and Docker**
-
 - 👨‍💻 All of my projects are available at [https://sanjeev-portfolio.vercel.app/](https://sanjeev-portfolio.vercel.app/)
-
-- 💬 Ask me about **Frontend and Next.js**
 
 - 📫 How to reach me **sanjeevkansyakar789@gmail.com**
 
